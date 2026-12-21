@@ -3,7 +3,7 @@
 ## Base URL
 
 - **Local development:** `http://localhost:8080`
-- **Production:** `https://poker-tutor-<hash>-uc.a.run.app`
+- **Your deployment:** `https://poker-tutor-<hash>-uc.a.run.app`
 
 All endpoints are prefixed with `/api/v1`.
 

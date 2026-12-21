@@ -1,5 +1,9 @@
 # "The Nut" Poker Tutor
 
+![Status: Deprecated](https://img.shields.io/badge/status-deprecated%20%C2%B7%202026--12--20-lightgrey)
+
+> **Deprecated on December 20, 2026.** This experiment is no longer maintained, and its hosted demo has been shut down. It was built on LLM models that newer releases have since replaced. The code stays here for reference. Write-up: https://labs.jking.ai/projects/poker-tutor
+
 **One-line summary:** An interactive Texas Hold'em game where an LLM opponent plays against you while a coaching agent provides real-time pot odds, probabilities, and GTO-based advice to help you identify "the nut."
 
 ---
